@@ -6,7 +6,7 @@ Entry: @drac-ximer, repo dracximer-sys/news-image-20261129.
 Sumber utama: Ungated (https://ungated.fyi/, ringkasan 29 Nov dari 80 sumber),
 Reuters news schedule 29 Nov, dan pencarian berita bertarget 29 Nov 2026
 (BBC, Reuters, AP, CNN, The Guardian, Al Jazeera, DW, dan lain-lain).
-**44 cerita terverifikasi.**
+**43 cerita terverifikasi.**
 
 Aturan jurnalisme (Harun, 19 Nov): foto nyata dari peristiwa hari itu saja —
 TIDAK ADA gambar hasil generate AI di entri ini. Foto hanya dari Wikimedia
@@ -35,7 +35,7 @@ Bukan foto wire (AP/Reuters/AFP/Getty).
    Rusia ke Nizhyn tewaskan 7, total 10 tewas di Ukraina. Sumber:
    Kyiv Independent / AFP / Reuters.
 
-## Tabel cerita (44)
+## Tabel cerita (43)
 
 | # | Cerita | Tanggal | Lokasi pin | Sumber |
 |---|---|---|---|---|
@@ -54,35 +54,34 @@ Bukan foto wire (AP/Reuters/AFP/Getty).
 | 13 | Runtuhan gedung Karachi: korban jadi 11; 8+ masih hilang | 28 Nov | Karachi | 365news / Abb Takk / PKRevenue |
 | 14 | Ledakan sekolah Kunar: 10 tewas, 110 luka; penyelidikan dibuka | 28 Nov (dilaporkan 29 Nov) | Asadabad | Al Jazeera / BBC |
 | 15 | Spanyol: PP+Vox diproyeksikan ~190 kursi, lewati ambang 176 | 29 Nov | Madrid | Reuters / El País via 40dB |
-| 16 | Final Davis Cup hari ini: Italia vs Spanyol di Bologna, 15:00 CET | 29 Nov | Bologna | Sportradar / Wikipedia / Tennis |
-| 17 | Spanyol kalahkan Inggris 2-0 di semifinal Davis Cup (Jodar, Alcaraz) | 28 Nov | Bologna | SportsLine / Wikipedia |
-| 18 | Arsenal jamu Man City di Emirates hari ini, 16:30 GMT | 29 Nov | London | Sky Sports / Ungated |
-| 19 | Man Utd perpanjang kontrak Fernandes sampai Juni 2028 | 29 Nov | Manchester | Sky Sports / Ungated |
-| 20 | Parade Thanksgiving Macy's ke-100 digelar Sabtu setelah penundaan pertama | 28 Nov | New York | YouTube roundup 29 Nov |
-| 21 | FCC setujui SpaceX Starmind: hingga 1 jt satelit pusat data AI orbital | 29 Nov | Washington DC | Ungated (Anadolu / Space.com / CNA) |
-| 22 | Peretas bobol platform Cloud One Angkatan Udara AS | 28 Nov (dilaporkan) | Washington DC | Reuters / CNA / Dawn |
-| 23 | Matematikawan Anthropic klaim Claude pecahkan hipotesis Riemann — belum terverifikasi | 29 Nov | San Francisco | Ungated (Phys.org / MIT Tech Review) |
-| 24 | Musk & SpaceX janjikan saham untuk anak-anak AS, ~$18 miliar | 25 Nov (dilaporkan 29 Nov) | Washington DC | Ungated (CNBC / CNA) |
-| 25 | PDB AS Q3 direvisi naik jadi 4,3%; Trump minta penyelidikan | 25 Nov (dilaporkan 29 Nov) | Washington DC | Ungated (Hindustan Times / CNA) |
-| 26 | Token World Liberty milik keluarga Trump anjlok ~50% semalam | 28 Nov | New York | Reuters schedule |
-| 27 | Belanja online Black Friday $13,1 miliar (+11%), rekor baru | 28 Nov | New York | Reuters / Adobe Analytics |
-| 28 | PBB: kelaparan memburuk di 16 hotspot sampai Mei 2027 | 29 Nov | Roma | Ungated (FAO / WFP via Straits Times) |
-| 29 | Pengadilan federal AS blokir sewa tambang laut dalam pertama | 29 Nov | Washington DC | Ungated latest |
-| 30 | Pembajakan kapal di Teluk Aden berakhir; awak selamat | 29 Nov (dilaporkan) | Teluk Aden | Facebook roundup 29 Nov |
-| 31 | Iran klaim jatuhkan drone musuh di atas Hormuz; belum terkonfirmasi | 29 Nov (dilaporkan) | Hormuz | joyofgreen.eu |
-| 32 | Tentara Sudan rebut desa Samsour di Blue Nile dari RSF | 29 Nov (dilaporkan) | Blue Nile | joyofgreen.eu |
-| 33 | Turki bubarkan TV pro-oposisi Halk TV, kata pemiliknya ke BBC | 29 Nov (dilaporkan) | Istanbul | joyofgreen.eu / BBC |
-| 34 | Presiden Yunani kunjungi Istanbul untuk pesta Patriarkat Ekumenis | 29 Nov | Istanbul | Reuters schedule |
-| 35 | Putri Kate daki gunung, lawan kanker dalam dokumenter intim | 29 Nov | London | Reuters schedule |
-| 36 | Iowa: tes air EPA usai ledakan tunjukkan tak ada timbal | 28 Nov | Iowa | Reuters schedule |
-| 37 | Le Sserafim gelar konser Pureflow di Singapura | 29 Nov | Singapura | Ungated latest |
-| 38 | AS punya 3 perusahaan AI frontier; China punya puluhan pesaing | 29 Nov | Washington DC | Ungated latest |
-| 39 | Netanyahu tawarkan Eisenkot giliran pertama sebagai PM | 28 Nov | Yerusalem | Reuters schedule |
-| 40 | Dorongan jaket puffer premium China mentok di konsumen | 29 Nov | Beijing | Reuters schedule |
-| 41 | Taliban perintahkan nama perempuan jadi 'Bibi' di dokumen Balkh | 29 Nov (dilaporkan) | Balkh | joyofgreen.eu |
-| 42 | Malaysia minta perusahaan hindari nama yang diblacklist AS | 29 Nov (dilaporkan) | Kuala Lumpur | joyofgreen.eu |
-| 43 | Jerman perketat pengamanan pabrik drone untuk Kyiv | 29 Nov (dilaporkan) | Berlin | joyofgreen.eu |
-| 44 | Zelensky: serangan sea-drone yang tenggelamkan korvet Merkury dilakukan sendiri | 28 Nov (dilaporkan 29 Nov) | Kyiv | YouTube roundup 29 Nov |
+| 16 | Spanyol kalahkan Inggris 2-0 di semifinal Davis Cup (Jodar, Alcaraz) | 28 Nov | Bologna | SportsLine / Wikipedia |
+| 17 | Arsenal jamu Man City di Emirates hari ini, 16:30 GMT | 29 Nov | London | Sky Sports / Ungated |
+| 18 | Man Utd perpanjang kontrak Fernandes sampai Juni 2028 | 29 Nov | Manchester | Sky Sports / Ungated |
+| 19 | Parade Thanksgiving Macy's ke-100 digelar Sabtu setelah penundaan pertama | 28 Nov | New York | YouTube roundup 29 Nov |
+| 20 | FCC setujui SpaceX Starmind: hingga 1 jt satelit pusat data AI orbital | 29 Nov | Washington DC | Ungated (Anadolu / Space.com / CNA) |
+| 21 | Peretas bobol platform Cloud One Angkatan Udara AS | 28 Nov (dilaporkan) | Washington DC | Reuters / CNA / Dawn |
+| 22 | Matematikawan Anthropic klaim Claude pecahkan hipotesis Riemann — belum terverifikasi | 29 Nov | San Francisco | Ungated (Phys.org / MIT Tech Review) |
+| 23 | Musk & SpaceX janjikan saham untuk anak-anak AS, ~$18 miliar | 25 Nov (dilaporkan 29 Nov) | Washington DC | Ungated (CNBC / CNA) |
+| 24 | PDB AS Q3 direvisi naik jadi 4,3%; Trump minta penyelidikan | 25 Nov (dilaporkan 29 Nov) | Washington DC | Ungated (Hindustan Times / CNA) |
+| 25 | Token World Liberty milik keluarga Trump anjlok ~50% semalam | 28 Nov | New York | Reuters schedule |
+| 26 | Belanja online Black Friday $13,1 miliar (+11%), rekor baru | 28 Nov | New York | Reuters / Adobe Analytics |
+| 27 | PBB: kelaparan memburuk di 16 hotspot sampai Mei 2027 | 29 Nov | Roma | Ungated (FAO / WFP via Straits Times) |
+| 28 | Pengadilan federal AS blokir sewa tambang laut dalam pertama | 29 Nov | Washington DC | Ungated latest |
+| 29 | Pembajakan kapal di Teluk Aden berakhir; awak selamat | 29 Nov (dilaporkan) | Teluk Aden | Facebook roundup 29 Nov |
+| 30 | Iran klaim jatuhkan drone musuh di atas Hormuz; belum terkonfirmasi | 29 Nov (dilaporkan) | Hormuz | joyofgreen.eu |
+| 31 | Tentara Sudan rebut desa Samsour di Blue Nile dari RSF | 29 Nov (dilaporkan) | Blue Nile | joyofgreen.eu |
+| 32 | Turki bubarkan TV pro-oposisi Halk TV, kata pemiliknya ke BBC | 29 Nov (dilaporkan) | Istanbul | joyofgreen.eu / BBC |
+| 33 | Presiden Yunani kunjungi Istanbul untuk pesta Patriarkat Ekumenis | 29 Nov | Istanbul | Reuters schedule |
+| 34 | Putri Kate daki gunung, lawan kanker dalam dokumenter intim | 29 Nov | London | Reuters schedule |
+| 35 | Iowa: tes air EPA usai ledakan tunjukkan tak ada timbal | 28 Nov | Iowa | Reuters schedule |
+| 36 | Le Sserafim gelar konser Pureflow di Singapura | 29 Nov | Singapura | Ungated latest |
+| 37 | AS punya 3 perusahaan AI frontier; China punya puluhan pesaing | 29 Nov | Washington DC | Ungated latest |
+| 38 | Netanyahu tawarkan Eisenkot giliran pertama sebagai PM | 28 Nov | Yerusalem | Reuters schedule |
+| 39 | Dorongan jaket puffer premium China mentok di konsumen | 29 Nov | Beijing | Reuters schedule |
+| 40 | Taliban perintahkan nama perempuan jadi 'Bibi' di dokumen Balkh | 29 Nov (dilaporkan) | Balkh | joyofgreen.eu |
+| 41 | Malaysia minta perusahaan hindari nama yang diblacklist AS | 29 Nov (dilaporkan) | Kuala Lumpur | joyofgreen.eu |
+| 42 | Jerman perketat pengamanan pabrik drone untuk Kyiv | 29 Nov (dilaporkan) | Berlin | joyofgreen.eu |
+| 43 | Zelensky: serangan sea-drone yang tenggelamkan korvet Merkury dilakukan sendiri | 28 Nov (dilaporkan 29 Nov) | Kyiv | YouTube roundup 29 Nov |
 
 ## DATE CHECK
 
